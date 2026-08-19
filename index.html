@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>愛媛県立西条農業高等学校</title>
+  <style>
+    /* 106. CSSによる背景色や文字色などの装飾 */
+    body {
+      font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;
+      line-height: 1.8;
+      color: #2c3e50;
+      background-color: #f4f8f5;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #2e7d32;
+      color: #ffffff;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    h1 {
+      margin: 0;
+      font-size: 2.2rem;
+    }
+    main {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    section {
+      background: #ffffff;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+    h2 {
+      color: #2e7d32;
+      border-bottom: 2px solid #a5d6a7;
+      padding-bottom: 0.5rem;
+    }
+    .img-container {
+      text-align: center;
+      margin: 1.5rem 0;
+    }
+    .img-container img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+    }
+    th, td {
+      border: 1px solid #e0e0e0;
+      padding: 0.8rem;
+      text-align: left;
+    }
+    th {
+      background-color: #e8f5e9;
+      color: #1b5e20;
+      width: 30%;
+    }
+    .button-group {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 1.5rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.8rem 1.5rem;
+      background-color: #2e7d32;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: background-color 0.3s;
+    }
+    .btn:hover {
+      background-color: #1b5e20;
+    }
+    .btn-secondary {
+      background-color: #558b2f;
+    }
+    .btn-secondary:hover {
+      background-color: #33691e;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      color: #666;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 101. ページの一番上に大見出し（学校名） -->
+  <header>
+    <h1>愛媛県立西条農業高等学校</h1>
+  </header>
+
+  <main>
+    <!-- 102. 学校の魅力・特徴の説明文（3文以上） -->
+    <section>
+      <h2>西条農業高校の魅力</h2>
+      <p>西条農業高等学校は、豊かな自然に囲まれた環境で命と食の尊さを学ぶ歴史ある専門高校です。地域社会や産業界と連携した実践的な授業を通して、未来の農業や地域を支える人材を育成しています。専門的な知識や技術はもちろん、部活動や行事を通して仲間とともに成長できる魅力あふれる学校です。</p>
+      
+      <!-- 105. 配布された写真ファイルを表示 -->
+      <div class="img-container">
+        <img src="school.jpg" alt="西条農業高校の様子">
+      </div>
+    </section>
+
+    <!-- 103. 学科やクラブ活動、行事などの紹介（箇条書きで3つ以上） -->
+    <section>
+      <h2>学校生活のハイライト</h2>
+      <ul>
+        <li><strong>専門的な学び（学科）：</strong> 食農科学科や環境工学科など、実践的な技術が身につく体験型の授業を展開しています。</li>
+        <li><strong>活気あるクラブ活動：</strong> 農業クラブをはじめ、運動部・文化部ともに地域に根ざした活動を行っています。</li>
+        <li><strong>豊かな学校行事：</strong> 農業祭や実習での収穫体験など、地域の方々と触れ合える温かいイベントが盛りだくさんです。</li>
+      </ul>
+    </section>
+
+    <!-- 104. 表（table）で学校情報をまとめる -->
+    <section>
+      <h2>学校概要</h2>
+      <table>
+        <tr>
+          <th>所在地</th>
+          <td>愛媛県西条市福武甲1170</td>
+        </tr>
+        <tr>
+          <th>設立</th>
+          <td>1921年（大正10年）</td>
+        </tr>
+        <tr>
+          <th>学科</th>
+          <td>食農科学科・環境工学科・生活デザイン科</td>
+        </tr>
+        <tr>
+          <th>生徒数</th>
+          <td>約300名</td>
+        </tr>
+      </table>
+
+      <!-- リンクボタン設置箇所 -->
+      <div class="button-group">
+        <!-- 107. ボタン①：公式サイトが開く -->
+        <a href="https://saijo-ah.esnet.ed.jp/" target="_blank" rel="noopener noreferrer" class="btn">
+          西条農業高校 公式サイト
+        </a>
+        <!-- 108. ボタン②：関連外部サイトが開く -->
+        <a href="https://ehime-c.esnet.ed.jp/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+          愛媛県教育委員会
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 西条農業高等学校 紹介ページ</p>
+  </footer>
+
+</body>
+</html>
